@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Rubik+Distressed&family=Rubik+Marker+Hatch&family=Sixtyfour+Convergence&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+
+    <title>Compra Coletiva</title>
+  </head>
+
+  <body>
+    <!-- Imagem com título do site -->
+    <header>
+      <div class="title">
+        <h1>
+          Compra Coletiva
+          <p>de Linhas</p>
+        </h1>
+      </div>
+      <div class="banner">
+        <img
+          src="img/linhas.jpg"
+          alt="Imagem com um conjunto de tufos de linhas organizados de modo a formar o contorno de um coração."
+        />
+        <!--Se publicar, dar o crédito da imagens(Foto de Karly Santiago na Unsplash)-->
+      </div>
+    </header>
+
+    <!-- Formulário para cadastrar comprador -->
+    <section class="newBuyer">
+      <input type="text" id="newBuyerName" placeholder="Nome do comprador:" />
+      <button onclick="addComprador()" class="addBtn">
+        Cadastrar Comprador
+      </button>
+    </section>
+
+    <!-- Formulário para adição das linhas -->
+    <section class="newItem">
+      <select id="selectBuyer" required>
+        <option value="">Selecione um comprador</option>
+      </select>
+      <input type="text" id="newColor" placeholder="Cor/Código:" />
+      <select id="newThickness" name="Espessura">
+        <option value="1mm">1mm</option>
+        <option value="0,75mm">0,75mm</option>
+        <option value="0,5mm">0,5mm</option>
+        <option value="0,35mm">0,35mm</option>
+      </select>
+      <input type="number" id="newQuantity" placeholder="Quantidade:" />
+      <input type="number" id="newPrice" placeholder="Valor:" />
+      <button onclick="newItem()" class="addBtn">Adicionar</button>
+    </section>
+
+    <!-- Lista de compradores adicionados -->
+    <section class="items" id="itemsContainer">
+      <!-- As tabelas serão criadas dinamicamente pelo JavaScript -->
+    </section>
+
+    <script src="scripts.js"></script>
+  </body>
+</html>

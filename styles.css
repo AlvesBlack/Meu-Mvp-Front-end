@@ -1,0 +1,320 @@
+body,
+ul,
+li {
+    font-family: sans-serif;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    background-color:rgb(221, 219, 219);
+}
+
+header {
+    background-color: rgb(221, 219, 219);
+    text-align: center;
+    position: relative;
+    width: 100%;
+    box-shadow: 0 4px 8px rgb(0, 0, 0);
+}
+
+.title {
+    color: rgb(0, 0, 0);
+    width: 100%;
+    position: absolute;
+    top: 130px;
+    font-size: 25px;
+    font-family: "Rubik Marker Hatch";
+           
+}
+
+.banner {
+    height: 360px;
+    overflow: hidden;
+}
+
+.banner img {
+    margin: 0px 0px 0px 0px;
+    width: 100%;
+    height: 720px;
+    object-fit: cover;
+}
+
+.newBuyer {
+    background-color: rgb(221, 219, 219);
+    padding: 20px 40px 0px;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    gap: 0;
+}
+
+.newBuyer h5 {
+    margin: 0 15px 0 0; /* Margem apenas à direita */
+    color: black; /* Cor do texto */
+    font-size: 16px;
+    font-weight: bold;
+    white-space: nowrap; /* Impede quebra de linha */
+}
+
+.newBuyer:after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+.newItem {
+    background-color: rgb(221, 219, 219);
+    padding: 20px 40px;
+    color: white;
+    display: flex;
+    justify-content: center;   
+    gap: 0;  
+}
+
+.newItem:after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+/* Novos estilos para as tabelas dinâmicas */
+.items {
+    margin: 20px 0;
+    padding: 0 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+.table-container {
+    width: 100%;
+    max-width: 1200px;
+    margin-bottom: 20px;
+}
+
+.comprador-title {
+    font-family: "Rubik Marker Hatch", sans-serif;
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #333;
+}
+
+.comprador-table {
+    background-color: white;
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.comprador-table th {
+    background-color: #f5f5f5;
+    font-weight: bold;
+    padding: 12px 8px;
+    text-align: left;
+}
+
+.comprador-table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.comprador-table tr:hover {
+    background: rgb(200, 199, 199);
+    cursor: pointer;
+}
+
+#selectBuyer {
+    margin: 0px;
+    border: 1px solid rgb(35, 32, 24);
+    border-radius: 5px 0 0 5px;
+    width: 25%;
+    padding: 10px;
+    font-size: 14px;
+    height: 40px;
+    box-sizing: border-box;
+}
+
+#newBuyerName {
+    margin: 0;
+    border: 1px solid rgb(35, 32, 24);
+    border-radius: 5px 0 0 5px; 
+    width: 25%; 
+    padding: 10px; 
+    font-size: 14px;
+    height: 40px; 
+    box-sizing: border-box;
+}
+
+#newColor {
+    margin: 0px;
+    border: 1px solid rgb(35, 32, 24);
+    border-left: none; /* Remove borda duplicada */
+    width: 15%;
+    padding: 10px;
+    font-size: 14px;
+    height: 40px;
+    box-sizing: border-box;
+}
+
+#newThickness {
+    margin: 0px;
+    border: 1px solid rgb(35, 32, 24);
+    border-left: none;
+    width: 10.5%;
+    padding: 10px;
+    font-size: 14px;
+    height: 40px;
+    box-sizing: border-box;
+}
+
+#newQuantity {
+    margin: 0;
+    border: 1px solid rgb(35, 32, 24);
+    border-left: none;
+    width: 8%;
+    padding: 10px;
+    font-size: 14px;
+    height: 40px;
+    box-sizing: border-box;
+}
+
+#newPrice {
+    margin: 0px;
+    border: 1px solid rgb(35, 32, 24);
+    border-left: none;
+    border-radius: 0;
+    width: 5%;
+    padding: 10px;
+    font-size: 14px;
+    height: 40px;
+    box-sizing: border-box;
+}
+
+.newBuyer .addBtn {
+    padding: 9px 10px;
+    background-color: rgb(17, 161, 29);
+    color: white;
+    text-align: center;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+    border-radius: 0 5px 5px 0; /* Borda arredondada à direita */
+    border: 1px solid rgb(35, 32, 24);
+    border-left: none; /* Remove borda duplicada */
+    height: 40px;
+    box-sizing: border-box;
+    white-space: nowrap;
+}
+
+.newItem .addBtn {
+    padding: 9px 10px;
+    background-color: rgb(17, 161, 29);
+    color: white;
+    text-align: center;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+    border-radius: 0 5px 5px 0;
+    border: 1px solid rgb(35, 32, 24);
+    border-left: none;
+    height: 40px;
+    box-sizing: border-box;
+}
+
+.addBtn:hover {
+    background-color: #39ed4e;
+    color: white;
+}
+
+.delBtn {
+    background-color: #f44336;
+    padding: 5px 10px;
+    font-size: 14px;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    color: white;
+}
+
+.delBtn:hover {
+    background-color: #d32f2f;
+}
+        
+.items {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.close:hover {
+    color: #f44336;
+    font-weight: bolder;
+}
+
+table,
+th,
+td {
+    border: 1px solid black;
+    border-collapse: collapse;
+    position: relative;
+    padding: 12px 8px 12px 10px;
+    font-size: 16px;
+    transition: 0.2s;
+    text-align: start;
+}
+
+table{
+    background-color: white;
+    width: 70%;
+}
+
+tr:nth-child(odd):nth-child(n + 2){
+    background-color: #eee;
+}
+
+th:nth-child(1){
+    width: 80%;
+}
+
+tr:nth-child(n + 2):hover {
+    background: rgb(200, 199, 199);
+    cursor: pointer;
+}
+
+@media(max-width: 1650px) {
+  
+.title {
+    top: calc(0.09 * var(--html-width));
+    font-size: calc(0.015 * var(--html-width));    
+}
+
+.banner img {
+    height: calc(0.33 * var(--html-width));
+}
+}
+
+@media(max-width: 1150px) {
+  
+.title {
+    top: calc(0.13 * var(--html-width));
+    font-size: calc(0.015 * var(--html-width));    
+}
+
+.banner img {
+    height: 400px;
+}
+}
+
+@media(max-width: 750px) {
+  
+.title {
+    top: calc(0.19 * var(--html-width));
+    font-size: calc(0.015 * var(--html-width));    
+}
+
+.banner img {
+    height: 400px;
+}
+}
